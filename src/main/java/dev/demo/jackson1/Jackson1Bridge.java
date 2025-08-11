@@ -1,6 +1,6 @@
 package dev.demo.jackson1;
 
-import org.codehaus.jackson.map.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import java.util.Map;
 
 public class Jackson1Bridge {
